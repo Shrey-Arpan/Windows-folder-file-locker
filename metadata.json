@@ -1,0 +1,6 @@
+{
+  "name": "Folder Locker with AES-256",
+  "description": "Securely lock and encrypt folders and files with password protection using industry-standard AES-256-GCM encryption entirely in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
